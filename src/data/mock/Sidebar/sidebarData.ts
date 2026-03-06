@@ -1,0 +1,158 @@
+import {
+    BarChart3,
+    Bug,
+    ChartNoAxesColumnIncreasing,
+    CreditCard,
+    LayoutDashboard,
+    Megaphone,
+    NotebookText,
+    Package,
+    PanelsTopLeft,
+    SquareUserRound,
+    User,
+} from 'lucide-react';
+
+export const sidebarItems = [
+    {
+        key: 'website',
+        icon: PanelsTopLeft,
+        subSidebarItems: [
+            { label: 'domainManagement', href: 'domainManagement' },
+            { label: 'cloudflareManagement', href: 'cloudflareManagement' },
+            { label: 'tenantManagement', href: 'tenantManagement' },
+            { label: 'themeManagement', href: 'themeManagement' },
+            { label: 'ptconfiguration', href: 'ptConfiguration' },
+            { label: 'agentManagement', href: 'agentManagement' },
+            { label: 'auditLogs', href: 'auditLogs' },
+            { label: 'settings', href: 'settings' },
+        ],
+    },
+    {
+        key: 'users',
+        href: 'users',
+        icon: User,
+        subSidebarItems: [
+            { label: 'userManagement', href: 'userManagement' },
+            { label: 'adminManagement', href: 'adminManagement' },
+            { label: 'permissionConfiguration', href: 'permissionConfiguration' },
+            { label: 'roleTemplateManagement', href: 'roleTemplateManagement' },
+            { label: 'permissionTemplate', href: 'permissionTemplate' },
+            { label: 'notificationTemplateManagement', href: 'notificationTemplateManagement' },
+            { label: 'userSettings', href: 'userSettings' },
+        ],
+    },
+    {
+        key: 'payment',
+        icon: CreditCard,
+        subSidebarItems: [
+            { label: 'gatewayManagement', href: 'gatewayManagement' },
+            { label: 'gatewayConfiguration', href: 'gatewayConfiguration' },
+            { label: 'notification', href: 'notification' },
+            { label: 'paymentLogs', href: 'paymentLogs' },
+            { label: 'settings', href: 'settings' },
+            { label: 'bankBookManagement', href: 'bankBookManagement' },
+            { label: 'withdrawalRequest', href: 'withdrawalRequest' },
+            { label: 'depositAndWithdrawalReports', href: 'depositAndWithdrawalReports' },
+            { label: 'depositRequest', href: 'depositRequest' },
+            { label: 'bankConfiguration', href: 'bankConfiguration' },
+            { label: 'bankManagement', href: 'bankManagement' },
+        ],
+    },
+    {
+        key: 'transactionWallet',
+        href: 'transactionWallet',
+        icon: LayoutDashboard,
+        subSidebarItems: [
+            { label: 'walletAdjustment', href: 'walletAdjustment' },
+            { label: 'currencies', href: 'currencies' },
+            { label: 'transactionManagement', href: 'transactionManagement' },
+            { label: 'tenantWalletManagement', href: 'tenantWalletManagement' },
+            { label: 'adminWalletOperation', href: 'adminWalletOperation' },
+        ],
+    },
+    {
+        key: 'promotionreward',
+        href: 'promotionreward',
+        icon: Megaphone,
+        subSidebarItems: [
+            { label: 'promotionManagement', href: 'promotionManagement' },
+            { label: 'bonusManagement', href: 'bonusManagement' },
+            { label: 'vipConfiguration', href: 'vipConfiguration' },
+        ],
+    },
+    {
+        key: 'affiliate',
+        href: 'affiliate',
+        icon: SquareUserRound,
+    },
+    {
+        key: 'aggregator',
+        href: 'aggregator',
+        icon: BarChart3,
+        subSidebarItems: [
+            { label: 'sportsAndLiveCasinoConfiguration', href: 'sportsAndLiveCasinoConfiguration' },
+            { label: 'gameConfigurationManagement', href: 'gameConfigurationManagement' },
+            { label: 'gameProviderConfiguration', href: 'gameProviderConfiguration' },
+        ],
+    },
+    {
+        key: 'notification',
+        href: 'notification',
+        icon: Package,
+    },
+    {
+        key: 'announcementcms',
+        icon: NotebookText,
+        subSidebarItems: [
+            { label: 'announcementManagement', href: 'announcementManagement' },
+            { label: 'contentManagement', href: 'contentManagement' },
+            { label: 'vipSystemConfiguration', href: 'vipSystemConfiguration' },
+            { label: 'configurationManagement', href: 'configurationManagement' },
+            { label: 'websiteHeaderManagement', href: 'websiteHeaderManagement' },
+            { label: 'seoConfiguration', href: 'seoConfiguration' },
+        ],
+    },
+    {
+        key: 'riskfraudservice',
+        href: 'riskfraudservice',
+        icon: Bug,
+        subSidebarItems: [
+            { label: 'blacklistManagement', href: 'blacklistManagement' },
+            { label: 'kycManagement', href: 'kycManagement' },
+        ],
+    },
+    {
+        key: 'reports',
+        href: 'reports',
+        icon: ChartNoAxesColumnIncreasing,
+        subSidebarItems: [
+            { label: 'gameRTPProviderPerformance', href: 'gameRTPProviderPerformance' },
+            { label: 'dailyGGRReport', href: 'dailyGGRReport' },
+            { label: 'dailyNGRReport', href: 'dailyNGRReport' },
+            { label: 'dailyNGRBreakdown', href: 'dailyNGRBreakdown' },
+            {
+                label: 'monthlyDetailedBonusCostBreakdownUSD',
+                href: 'monthlyDetailedBonusCostBreakdownUSD',
+            },
+            {
+                label: 'affiliateCommissionPerformanceReport',
+                href: 'affiliateCommissionPerformanceReport',
+            },
+            {
+                label: 'referralCommissionAndProfitSharingReportsMonthly',
+                href: 'referralCommissionAndProfitSharingReportsMonthly',
+            },
+            {
+                label: 'promotionBonusClaimandReleaseReportMonthly',
+                href: 'promotionBonusClaimandReleaseReportMonthly',
+            },
+            {
+                label: 'multiLevelAffiliateStructureMonthlyReport',
+                href: 'multiLevelAffiliateStructureMonthlyReport',
+            },
+            { label: 'monthlyTrafficSourcePerformance', href: 'monthlyTrafficSourcePerformance' },
+            { label: 'operatorPlayerBetHistory', href: 'operatorPlayerBetHistory' },
+            { label: 'cashRebateBackTransactionReview', href: 'cashRebateBackTransactionReview' },
+        ],
+    },
+];

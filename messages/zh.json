@@ -1,0 +1,913 @@
+{
+    "sidebarItems": {
+        "website": "网站",
+        "domainManagement": "域名管理",
+        "cloudflareDomain": "Cloudflare 域名",
+        "cloudflareManagement": "Cloudflare 管理",
+        "tenantManagement": "租户管理",
+        "themeManagement": "主题管理",
+        "agentManagement": "Agent 管理",
+        "ptconfiguration": "PT 配置",
+        "settings": "设置",
+        "users": "用户",
+        "userManagement": "用户管理",
+        "adminManagement": "管理员管理",
+        "permissionConfiguration": "权限配置",
+        "notificationTemplateManagement": "通知模板管理",
+        "userSettings": "设置",
+        "payment": "支付",
+        "gatewayManagement": "网关管理",
+        "gatewayConfiguration": "网关配置",
+        "paymentLogs": "支付日志",
+        "bankBookManagement": "银行账本管理",
+        "withdrawalManagement": "提现管理",
+        "withdrawalRequest": "提现请求",
+        "depositAndWithdrawalReports": "存取款报告",
+        "depositRequest": "存款请求",
+        "bankConfiguration": "银行配置",
+        "bankManagement": "银行管理",
+        "transactionWallet": "交易钱包",
+        "walletAdjustment": "钱包调整",
+        "currencies": "货币",
+        "transactionManagement": "交易管理",
+        "tenantWalletManagement": "租户钱包管理",
+        "adminWalletOperation": "管理员钱包操作",
+        "promotionreward": "促销 & 奖励",
+        "affiliate": "推广",
+        "aggregator": "聚合",
+        "notification": "通知",
+        "announcement": "公告",
+        "announcementcms": "公告管理",
+        "seoConfiguration": "SEO配置",
+        "riskfraudservice": "风险 & 欺诈服务",
+        "blacklistManagement": "黑名单管理",
+        "kycManagement": "了解您的客户管理",
+        "promotionManagement": "促销管理",
+        "bonusManagement": "红利管理",
+        "vipConfiguration": "VIP配置",
+        "sportsAndLiveCasinoConfiguration": "体育和真人娱乐场配置",
+        "gameConfigurationManagement": "游戏配置管理",
+        "gameProviderConfiguration": "游戏提供商配置",
+        "reports": "报告",
+        "gameRTPProviderPerformance": "游戏 RTP 和提供商绩效",
+        "dailyGGRReport": "每日 GGR 报告（多货币）",
+        "dailyNGRReport": "每日 NGR 报告（多货币）",
+        "dailyNGRBreakdown": "每日摘要多货币 NGR 计算细目",
+        "monthlyDetailedBonusCostBreakdownUSD": "每月详细红利成本细目（美元）",
+        "affiliateCommissionPerformanceReport": "推广佣金和利润分享月报",
+        "referralCommissionAndProfitSharingReportsMonthly": "推荐佣金和利润分享月报",
+        "promotionBonusClaimandReleaseReportMonthly": "促销/红利认领和释放月报",
+        "multiLevelAffiliateStructureMonthlyReport": "多级推广结构月度报告",
+        "monthlyTrafficSourcePerformance": "月度流量来源绩效",
+        "operatorPlayerBetHistory": "玩家投注历史报告",
+        "cashRebateBackTransactionReview": "现金返利交易审核"
+    },
+    "NotFoundPage": {
+        "message": "404 - 页面未找到"
+    },
+    "FilterWrapper": {
+        "searchPlaceholder": "搜索筛选条件",
+        "cancelButton": "取消",
+        "applyButton": "应用"
+    },
+    "FilterComponents": {
+        "dateTimePlaceholder": "选择日期和时间",
+        "datePlaceholder": "选择日期",
+        "dateRangePlaceholder": "选择日期范围",
+        "searchPlaceholder": "搜索..."
+    },
+    "Components": {
+        "ViewOption": {
+            "title": "查看选项"
+        },
+        "SearchBar": {
+            "placeholder": "搜索"
+        }
+    },
+    "users": {
+        "title": "页面未找到"
+    },
+    "cloudflareManagement": {
+        "title": "Cloudflare 管理",
+        "toast": {
+            "managementDeleteSuccess": "管理删除成功",
+            "managementDeleteError": "管理删除失败",
+            "addAPIKeySuccess": "API 密钥添加成功",
+            "failedToAddAPIKey": "添加 API 密钥失败",
+            "failedToAddCloudflareAccount": "添加 Cloudflare 账户失败",
+            "successfullyDeletedCloudflareAccount": "Cloudflare 账户删除成功",
+            "failedToDeleteCloudflareAccount": "删除 Cloudflare 账户失败"
+        },
+        "message": {
+            "confirmLetter": "您确定要删除此 Cloudflare 账户吗？"
+        },
+        "modal": {
+            "title": "添加 Cloudflare 账户",
+            "discard_btn": "取消",
+            "add_btn": "添加",
+            "submitting": "正在提交..."
+        },
+        "inputfield": {
+            "placeholder": "请输入 Cloudflare API 密钥",
+            "error": "API 密钥是必填项"
+        },
+        "status": {
+            "connected": "已连接",
+            "disconnected": "已断开"
+        }
+    },
+    "domainManagement": {
+        "addTitle": "添加域名",
+        "editTitle": "编辑域名",
+        "placeholderDomain": "输入域名",
+        "toast": {
+            "domainAddSuccess": "域名添加成功",
+            "domainEditSuccess": "域名编辑成功",
+            "domainDeleteSuccess": "域名删除成功",
+            "domainDeleteError": "删除域名失败",
+            "domainSubmitFailed": "提交域名失败"
+        },
+        "message": {
+            "confirmLetter": "你确定要删除该域名吗？"
+        },
+        "modal": {
+            "addTitle": "添加域名",
+            "editTitle": "编辑域名",
+            "discard_btn": "放弃",
+            "add_btn": "添加",
+            "submitting": "提交中..."
+        },
+        "inputfield": {
+            "title": {
+                "domainName": "域名",
+                "domainType": "类型",
+                "cloudflareAccount": "选择 Cloudflare 账户",
+                "defaultAffiliateCode": "默认推广代码",
+                "redirectURL": "重定向 URL",
+                "enterCode": "输入代码",
+                "optional": "可选",
+                "allowedCountries": "国家访问权限"
+            },
+            "placeholder": {
+                "domainName": "请输入域名",
+                "domainType": "选择域名类型",
+                "cloudflare": "选择账户",
+                "defaultAffiliateCode": "输入代码",
+                "allowedCountries": "选择国家"
+            },
+            "error": {
+                "domainNameRequired": "域名是必填项",
+                "domainTypeRequired": "域名类型是必填项",
+                "cloudflareRequired": "Cloudflare 账户是必填项",
+                "countries": "至少选择一个国家",
+                "invalidURL": "URL 格式无效"
+            },
+            "typeOptions": {
+                "tenant_domain": "租户",
+                "affiliate_domain": "推广",
+                "agent_domain": "代理"
+            }
+        }
+    },
+    "tenantManagement": {
+        "addTitle": "添加租户",
+        "editTitle": "编辑租户",
+        "placeholderDomain": "输入租户",
+        "toast": {
+            "tenantAddSuccess": "租户添加成功",
+            "tenantAdFailed": "添加子租户失败",
+            "tenantEditSuccess": "租户编辑成功",
+            "tenantDeleteSuccess": "租户删除成功",
+            "tenantDeleteError": "删除租户失败",
+            "tenantSubmitFailed": "提交租户失败",
+            "editPtTemplateSuccess": "PT 模板编辑成功",
+            "failedEditPtTemplateAPIKey": "",
+            "failedToEditPtTemplate": "",
+            "DepositFailed": "存款失败",
+            "WithdrawFailed": "提现失败",
+            "DepositSuccess": "存款成功",
+            "WithdrawSuccess": "提现成功",
+            "TransferFailed": "转账失败",
+            "ptTemplateSubmitSuccess": "PT 模板提交成功",
+            "ptTemplateSubmitFailed": "提交 PT 模板失败"
+        },
+        "filter": {
+            "title": "子租户筛选"
+        },
+        "message": {
+            "confirmLetter": "您确定要删除此租户吗？"
+        },
+        "modal": {
+            "addTitle": "添加租户",
+            "addProvider": "添加提供商",
+            "editTitle": "编辑租户",
+            "discard_btn": "取消",
+            "add_btn": "创建",
+            "save_btn": "保存",
+            "save_change_btn": "保存更改",
+            "done_btn": "完成",
+            "submitting": "正在提交...",
+            "ptTemplate": "PT 模板",
+            "balance": "租户余额",
+            "depositAmount": "输入存款金额",
+            "deposit": "转入",
+            "withdraw": "转出",
+            "confirmTransfer": "确认转账"
+        },
+        "inputfield": {
+            "title": {
+                "UserName": "用户名",
+                "AccountNickname": "账户昵称",
+                "CountryTimezone": "国家时区",
+                "Currency": "货币",
+                "Password": "密码",
+                "TenantCode": "租户代码",
+                "PT%Template": "PT 模板",
+                "redirectURL": "登录白名单 IP",
+                "whitelistIP": "登录白名单 IP",
+                "optional": "可选",
+                "add_currency": "添加货币",
+                "language": "语言"
+            },
+            "placeholder": {
+                "UserName": "用户名",
+                "AccountNickname": "账户昵称",
+                "cloudflareAccount": "选择 Cloudflare 账户",
+                "Password": "密码",
+                "redirectURL": "登录白名单 IP",
+                "tenantCode": "租户代码",
+                "CountryTimezone": "选择国家/时区",
+                "Currency": "选择货币",
+                "TenantCode": "输入租户代码",
+                "PTTemplate": "输入 PT 模板",
+                "templateName": "输入名称",
+                "description": "描述",
+                "language": "选择语言"
+            },
+            "error": {
+                "usernameRequired": "用户名是必填项",
+                "nicknameRequired": "昵称是必填项",
+                "countryTimezoneRequired": "国家/时区是必填项",
+                "currencyRequired": "货币是必填项",
+                "passwordRequired": "密码是必填项",
+                "tenantCodeRequired": "租户代码是必填项",
+                "ptTemplateRequired": "PT 模板是必填项",
+                "whitelistIpRequired": "白名单 IP 是必填项",
+                "amountRequired": "金额是必填项",
+                "templateNameRequired": "模板名称是必填项",
+                "descriptionRequired": "描述是必填项"
+            },
+            "CountryTimezoneOptions": {
+                "countrytimezone_domain": "国家/时区",
+                "affiliate_domain": "推广",
+                "agent_domain": "代理"
+            },
+            "typeOptions": {
+                "CST": "CST"
+            },
+            "PTTemplateoptions": {
+                "pragmatic_play": "Pragmatic Play",
+                "evolution": "Evolution Gaming",
+                "afb_sports": "AFB Sports",
+                "ibc_sports": "IBC Sports",
+                "jili": "JILI",
+                "pg_soft": "PG Soft"
+            }
+        },
+        "systemAccess": {
+            "promotion_enabled": "促销",
+            "vip_system_enabled": "VIP 系统",
+            "affiliate_enabled": "推广",
+            "achievement_enabled": "成就",
+            "rebate_enabled": "返水",
+            "cashback_enabled": "返现",
+            "referral_enabled": "推荐",
+            "discard_btn": "取消",
+            "save_change_btn": "保存更改",
+            "submitting": "正在提交...",
+            "toast": {
+                "systemAccessUpdateSuccess": "系统访问更新成功",
+                "systemAccessUpdateFailed": "更新系统访问失败"
+            }
+        }
+    },
+    "ptManagement": {
+        "title": "PT 模板",
+        "addButtonTitle": "+ 创建模板",
+        "modal": {
+            "ptTemplate": "创建 PT 模板",
+            "ptTemplateName": "模板名称",
+            "ptTemplateDescription": "描述",
+            "editPtTemplate": "编辑 PT 模板",
+            "addTitle": "添加租户",
+            "addProvider": "添加提供商",
+            "editTitle": "编辑租户",
+            "discard_btn": "取消",
+            "add_btn": "创建",
+            "save_btn": "保存",
+            "edit_btn": "编辑",
+            "save_change_btn": "保存更改",
+            "done_btn": "完成",
+            "submitting": "正在提交...",
+            "saving": "正在保存...",
+            "balance": "租户余额",
+            "depositAmount": "输入存款金额",
+            "deposit": "转入",
+            "withdraw": "转出",
+            "confirmTransfer": "确认转账"
+        },
+        "toast": {
+            "ptTemplateSubmitSuccess": "PT 模板提交成功",
+            "ptTemplateAddSuccess": "PT 模板添加成功",
+            "ptTemplateAddFailed": "PT 模板编辑成功",
+            "ptTemplateDeleteSuccess": "PT 模板删除成功",
+            "ptTemplateDeleteFailed": "删除 PT 模板失败",
+            "ptTemplateUpdateSuccess": "PT 模板更新成功",
+            "ptTemplateUpdateFailed": "更新 PT 模板失败",
+            "ptTemplateSubmitFailed": "提交 PT 模板失败"
+        },
+        "inputfield": {
+            "title": {
+                "UserName": "用户名",
+                "AccountNickname": "账户昵称",
+                "CountryTimezone": "国家时区",
+                "Currency": "货币",
+                "Password": "密码",
+                "TenantCode": "租户代码",
+                "PT%Template": "PT 模板",
+                "redirectURL": "登录白名单 IP",
+                "whitelistIP": "登录白名单 IP",
+                "optional": "可选",
+                "add_currency": "添加货币"
+            },
+            "placeholder": {
+                "UserName": "用户名",
+                "AccountNickname": "账户昵称",
+                "cloudflareAccount": "选择 Cloudflare 账户",
+                "Password": "密码",
+                "redirectURL": "登录白名单 IP",
+                "tenantCode": "租户代码",
+                "CountryTimezone": "选择国家/时区",
+                "Currency": "选择货币",
+                "TenantCode": "输入租户代码",
+                "PTTemplate": "输入 PT 模板",
+                "templateName": "输入名称",
+                "description": "描述"
+            },
+            "error": {
+                "usernameRequired": "用户名是必填项",
+                "nicknameRequired": "昵称是必填项",
+                "countryTimezoneRequired": "国家/时区是必填项",
+                "currencyRequired": "货币是必填项",
+                "passwordRequired": "密码是必填项",
+                "tenantCodeRequired": "租户代码是必填项",
+                "ptTemplateRequired": "PT 模板是必填项",
+                "whitelistIpRequired": "白名单 IP 是必填项",
+                "amountRequired": "金额是必填项",
+                "templateNameRequired": "模板名称是必填项",
+                "descriptionRequired": "描述是必填项"
+            },
+            "CountryTimezoneOptions": {
+                "countrytimezone_domain": "国家/时区",
+                "affiliate_domain": "推广",
+                "agent_domain": "代理"
+            },
+            "typeOptions": {
+                "CST": "CST"
+            },
+            "PTTemplateoptions": {
+                "pragmatic_play": "Pragmatic Play",
+                "evolution": "Evolution Gaming",
+                "afb_sports": "AFB Sports",
+                "ibc_sports": "IBC Sports",
+                "jili": "JILI",
+                "pg_soft": "PG Soft"
+            }
+        }
+    },
+    "themeManagement": {
+        "title": "主题管理",
+        "addButtonTitle": "+ 创建主题",
+        "inputfield": {
+            "error": {
+                "name": "名称是必填项",
+                "cloudfrontOriginDomain": "Cloudfront 源域名是必填项",
+                "cloudfrontDistributionId": "Cloudfront 分发 ID 是必填项",
+                "description": "描述是必填项",
+                "cloudfront_origin_domain": "Cloudfront 源域名是必填项"
+            },
+            "placeholder": {
+                "name": "输入名称",
+                "cloudfrontOriginDomain": "输入域名",
+                "cloudfrontDistributionId": "输入 ID",
+                "description": "描述"
+            }
+        },
+        "modal": {
+            "title": "新主题",
+            "discard_btn": "取消",
+            "add_btn": "添加",
+            "submitting": "正在提交..."
+        },
+        "toast": {
+            "addThemeSuccess": "主题添加成功",
+            "failedToAddTheme": "添加主题失败",
+            "updateThemeSuccess": "主题更新成功",
+            "updateThemeFailed": "更新主题失败",
+            "deleteThemeSuccess": "主题删除成功",
+            "deleteThemeFailed": "删除主题失败"
+        },
+        "edit": {
+            "cloudfrontOriginDomain": "Cloudfront 源域名",
+            "description": "描述",
+            "discard_btn": "取消",
+            "save_btn": "保存更改"
+        }
+    },
+    "agentManagement": {
+        "title": "代理管理",
+        "addButtonTitle": "+ 添加代理",
+        "inputfield": {
+            "title": {
+                "agentCode": "代理代码",
+                "emailAddress": "电子邮箱",
+                "initialBalance": "初始余额",
+                "agentUsername": "代理用户名",
+                "whitelistIps": "白名单 IP",
+                "agentName": "代理名称",
+                "contactNumber": "联系电话",
+                "ptTemplate": "PT% 模板",
+                "agentPassword": "代理密码"
+            },
+            "placeholder": {
+                "agentCode": "输入代码",
+                "emailAddress": "电子邮箱",
+                "initialBalance": "0.00",
+                "agentUsername": "代理用户名",
+                "whitelistIps": "",
+                "agentName": "代理名称",
+                "contactNumber": "联系电话",
+                "ptTemplate": "PT% 模板",
+                "agentPassword": "代理密码"
+            },
+            "error": {
+                "agentCodeRequired": "代理代码是必填项",
+                "agentNameRequired": "代理名称是必填项",
+                "agentEmailRequired": "电子邮箱是必填项",
+                "agentEmailInvalid": "电子邮箱必须是有效的邮箱格式",
+                "agentPhoneRequired": "联系电话是必填项",
+                "agentPhoneInvalid": "联系电话必须是有效的电话格式",
+                "initialBalanceType": "初始余额必须是有效的数字",
+                "initialBalanceRequired": "初始余额是必填项",
+                "initialCurrencyRequired": "货币是必填项"
+            }
+        },
+        "modal": {
+            "addAgent": {
+                "title": "添加代理"
+            },
+            "discard_btn": "取消",
+            "create_btn": "创建",
+            "save_change_btn": "保存更改",
+            "submitting": "正在提交..."
+        },
+        "toast": {
+            "agentAddSuccess": "代理添加成功",
+            "agentAddFailed": "添加代理失败",
+            "agentEditSuccess": "代理更新成功",
+            "agentEditFailed": "更新代理失败"
+        }
+    },
+    "Settings": {
+        "modal": {
+            "created_at": "创建时间：{date}",
+            "updated_at": "更新时间：{date}",
+            "status": "状态",
+            "configuration": "配置",
+            "country_timezone": "国家时区",
+            "root_admin_pass": "Root 管理员密码",
+            "whitelist_ip": "登录白名单 IP",
+            "add_ip_address": "+ 添加 IP 地址",
+            "theme_configuration": "主题配置",
+            "theme_selection": "主题选择",
+            "primary": "主色",
+            "secondary": "辅色",
+            "accent": "强调色",
+            "background": "背景色",
+            "text": "文本色",
+            "system_access": "系统访问",
+            "currencies": "货币",
+            "game_settings": "游戏设置",
+            "primary_currency": "主要货币",
+            "pt_template": "PT 模板",
+            "pt_percentage": "PT 百分比",
+            "configuration_logs": "配置日志",
+            "save_change_btn": "保存更改",
+            "discard_btn": "取消",
+            "submitting": "正在提交...",
+            "loading": "加载中..."
+        },
+        "table": {
+            "datetime": "日期与时间",
+            "action": "操作",
+            "performed_by": "执行人",
+            "details": "详情",
+            "ip_address": "IP 地址",
+            "loading": "加载中...",
+            "no_logs": "未找到配置日志"
+        },
+        "actions": {
+            "UPDATE_TENANT_LANGUAGES": "更新语言",
+            "UPDATE_TENANT_BRANDING": "更新品牌",
+            "UPDATE_SYSTEM_ACCESS": "更新系统访问",
+            "UPDATE_TENANT_COLORS": "更新颜色",
+            "UPDATE_TENANT_THEME": "更新主题",
+            "UPDATE_TENANT_CURRENCIES": "更新货币",
+            "UPDATE_PT_TEMPLATE": "更新 PT 模板",
+            "UPDATE_TENANT_COUNTRY": "更新国家",
+            "UPDATE_TENANT_TIMEZONE": "更新时区",
+            "UPDATE_WHITELISTED_IPS": "更新白名单 IP"
+        },
+        "toast": {
+            "settingsUpdateSuccess": "设置更新成功",
+            "settingsUpdateFailed": "更新设置失败"
+        }
+    },
+    "announcementManagement": {
+        "title": "公告管理",
+        "addButtonTitle": "+ 添加公告",
+        "modal": {
+            "discard_btn": "取消",
+            "add_btn": "添加",
+            "submitting": "正在提交...",
+            "announcementAddTitle": "创建公告"
+        },
+        "inputfield": {},
+        "toast": {
+            "announcementAddSuccess": "公告添加成功",
+            "announcementAddFailed": "添加公告失败",
+            "announcementEditSuccess": "公告编辑成功",
+            "announcementEditFailed": "编辑公告失败",
+            "announcementDeleteSuccess": "公告删除成功",
+            "announcementDeleteFailed": "删除公告失败",
+            "announcementStatusEditFailed": "编辑公告状态失败"
+        },
+        "message": {
+            "confirmLetter": "您确定要删除此公告吗？"
+        }
+    },
+    "contentManagement": {
+        "title": "内容管理"
+    },
+    "WalletAdjustment": {
+        "title": "手动钱包调整",
+        "addButton": "手动调整",
+        "searchPlaceholder": "按用户名搜索",
+        "filterButton": "筛选",
+        "Table": {
+            "transactionId": "交易编号",
+            "username": "用户名",
+            "type": "类型",
+            "amountAndCurrency": "金额与货币",
+            "walletType": "钱包类型",
+            "balanceBeforeAfter": "前后余额",
+            "reason": "原因",
+            "reference": "参考",
+            "createdByName": "创建者",
+            "transactionDate": "交易日期",
+            "loading": "正在加载调整记录...",
+            "empty": "未找到调整记录。"
+        },
+        "AddModal": {
+            "title": "创建调整",
+            "usernameLabel": "用户名",
+            "usernamePlaceholder": "搜索用户名",
+            "typeLabel": "类型",
+            "amountLabel": "金额",
+            "amountPlaceholder": "输入金额",
+            "currencyNameLabel": "货币名称",
+            "walletTypeLabel": "钱包类型",
+            "reasonLabel": "原因",
+            "referenceLabel": "参考（可选）",
+            "cancelButton": "取消",
+            "saveButton": "创建调整",
+            "savingButton": "正在创建...",
+            "hasErrors": "请修正以上错误。"
+        },
+        "Filter": {
+            "title": "手动钱包调整",
+            "subtitle": "所有可用筛选条件",
+            "dateLabel": "日期",
+            "currencyLabel": "货币",
+            "currencyPlaceholder": "选择货币...",
+            "typeLabel": "类型",
+            "typePlaceholder": "选择类型...",
+            "searchByUserIdLabel": "按用户ID搜索",
+            "createdByLabel": "创建人"
+        },
+        "SpecialWords": {
+            "Type": {
+                "withdrawal": "提现",
+                "deposit": "存款"
+            },
+            "WalletType": {
+                "main": "主钱包",
+                "bonus": "红利钱包"
+            }
+        }
+    },
+    "CurrenciesManagement": {
+        "title": "货币管理",
+        "addButton": "添加货币",
+        "searchPlaceholder": "按货币代码或名称搜索",
+        "filterButton": "筛选",
+        "Table": {
+            "currency": "货币",
+            "currencyName": "货币名称",
+            "symbol": "符号",
+            "network": "网络",
+            "decimalPlaces": "小数位数",
+            "exchangeRate": "汇率",
+            "lastUpdateTime": "最后更新时间",
+            "volume": "24小时交易量",
+            "count": "24小时交易次数",
+            "status": "状态",
+            "actions": "操作",
+            "loading": "正在加载货币...",
+            "empty": "未找到货币。"
+        },
+        "Modal": {
+            "addTitle": "添加货币",
+            "editTitle": "编辑货币",
+            "currencyCodeLabel": "货币代码",
+            "currencyCodePlaceholder": "选择货币代码",
+            "loadingCurrencies": "正在加载货币...",
+            "currencyNameLabel": "货币名称",
+            "currencyNamePlaceholder": "输入货币名称（例如：美元）",
+            "currencySymbolLabel": "货币符号",
+            "currencySymbolPlaceholder": "输入货币符号（例如：$）",
+            "decimalPlaceLabel": "小数位数",
+            "decimalPlacePlaceholder": "选择小数位数",
+            "active": "启用",
+            "inactive": "停用",
+            "currencyAutoUpdateActive": "自动更新已启用",
+            "currencyAutoUpdateInactive": "自动更新已停用",
+            "cancelButton": "取消",
+            "saveButton": "保存",
+            "updateButton": "更新",
+            "savingButton": "正在保存...",
+            "hasErrors": "请修正以上错误。"
+        },
+        "Filter": {
+            "title": "货币管理筛选",
+            "subtitle": "所有可用筛选条件",
+            "currenciesLabel": "货币",
+            "currenciesPlaceholder": "选择货币...",
+            "statusLabel": "状态",
+            "typeLabel": "类型"
+        },
+        "SpecialWords": {
+            "Status": {
+                "active": "启用",
+                "inactive": "未激活"
+            },
+            "Type": {
+                "fiat": "法定货币",
+                "crypto": "加密货币"
+            },
+            "notApplicable": "不适用"
+        }
+    },
+    "TransactionManagement": {
+        "title": "交易管理",
+        "searchPlaceholder": "按用户名搜索",
+        "filterButton": "筛选",
+        "Table": {
+            "transactionId": "交易编号",
+            "username": "用户名",
+            "contact": "联系方式",
+            "tags": "标签",
+            "amountAndCurrency": "金额 & 货币",
+            "walletType": "钱包类型",
+            "balanceBeforeAfter": "前后余额",
+            "date": "创建 & 完成时间",
+            "createdDate": "创建时间：{date}",
+            "completedDate": "完成时间：{date}",
+            "loading": "正在加载交易记录...",
+            "empty": "未找到交易记录。"
+        },
+        "Filter": {
+            "title": "交易管理筛选",
+            "subtitle": "所有可用筛选条件",
+            "dateLabel": "日期范围",
+            "currencyLabel": "货币",
+            "currencyPlaceholder": "选择货币...",
+            "transactionTypeLabel": "交易类型",
+            "transactionTypePlaceholder": "选择交易类型...",
+            "statusLabel": "状态",
+            "statusPlaceholder": "选择状态...",
+            "walletTypeLabel": "钱包类型",
+            "walletTypePlaceholder": "选择钱包类型..."
+        },
+        "SpecialWords": {
+            "Type": {
+                "withdrawal": "提现",
+                "deposit": "存款",
+                "correction": "调整",
+                "bet": "下注",
+                "win": "赢",
+                "adjustment": "调整",
+                "transfer": "转账",
+                "refund": "退款",
+                "bonus": "红利钱包"
+            },
+            "WalletType": {
+                "main": "主钱包",
+                "bonus": "红利钱包"
+            },
+            "Status": {
+                "completed": "已完成",
+                "pending": "待处理",
+                "failed": "失败",
+                "processing": "处理中",
+                "cancelled": "已取消"
+            }
+        }
+    },
+    "TenantWalletManagement": {
+        "title": "租户钱包管理",
+        "loading": "正在加载余额...",
+        "BalanceCard": {
+            "totalBalance": "总余额"
+        }
+    },
+    "AdminWalletOperation": {
+        "title": "管理员钱包操作",
+        "searchPlaceholder": "按管理员姓名搜索",
+        "filterButton": "筛选",
+        "Table": {
+            "tenantName": "租户名称",
+            "type": "类型",
+            "adminName": "管理员名称",
+            "amountAndCurrency": "金额与货币",
+            "balanceBeforeAfter": "前后余额",
+            "createdBy": "创建人",
+            "createdAt": "创建时间",
+            "loading": "正在加载操作...",
+            "empty": "未找到管理员钱包转账记录。"
+        },
+        "Filter": {
+            "title": "管理员钱包操作筛选",
+            "subtitle": "所有可用筛选条件",
+            "dateRangeLabel": "日期范围",
+            "currencyLabel": "货币",
+            "currencyPlaceholder": "选择的货币...",
+            "directionLabel": "方向"
+        },
+        "SpecialWords": {
+            "Direction": {
+                "adminToTenant": "管理员转至租户",
+                "tenantToAdmin": "租户转至管理员"
+            },
+            "Status": {
+                "completed": "已完成",
+                "failed": "失败",
+                "pending": "待处理"
+            }
+        }
+    },
+    "confirmDialog": {
+        "Cancel": "取消",
+        "Ok": "确定"
+    },
+    "deleteDialog": {
+        "title": "您确定要删除此项目吗？",
+        "description": "此操作无法撤销。",
+        "confirm": "删除",
+        "cancel": "取消"
+    },
+    "ConfirmCloseModal": {
+        "title": "确认关闭",
+        "message": "您有未保存的更改。确定要放弃吗？",
+        "confirm": "确定",
+        "cancel": "取消"
+    },
+    "promotionManagement": {
+        "createPromotion": "创建促销",
+        "filter": "筛选"
+    },
+    "bonusManagement": {
+        "title": "红利管理",
+        "createBonus": "创建红利",
+        "filter": "筛选",
+        "tabs": {
+            "pendingApproval": "待审批红利",
+            "bonusClaim": "红利领取"
+        },
+        "createBonusModal": {
+            "title": "创建红利",
+            "usernameLabel": "用户名",
+            "usernamePlaceholder": "输入用户名",
+            "bonusAmountLabel": "红利金额",
+            "bonusAmountPlaceholder": "输入红利金额",
+            "currencyLabel": "货币",
+            "currencyPlaceholder": "输入货币（例如：USD）",
+            "turnoverMultiplierLabel": "流水倍数",
+            "turnoverMultiplierPlaceholder": "输入流水倍数",
+            "expiryDateLabel": "到期日期",
+            "gameAllowedLabel": "允许游戏",
+            "gameAllowedPlaceholder": "输入允许的游戏",
+            "reasonLabel": "原因",
+            "reasonPlaceholder": "输入原因（可选）",
+            "referenceIdLabel": "参考编号",
+            "referenceIdPlaceholder": "输入参考编号（可选）",
+            "cancelButton": "取消",
+            "createButton": "创建红利"
+        },
+        "pendingApprovalTable": {
+            "bonusId": "红利编号",
+            "username": "用户名",
+            "userTags": "用户标签",
+            "bonusType": "红利类型",
+            "amount": "金额",
+            "status": "状态",
+            "requestDate": "请求日期",
+            "action": "操作",
+            "reviewButton": "审核",
+            "loading": "正在加载待审批红利...",
+            "empty": "未找到待审批红利。"
+        },
+        "bonusClaimTable": {
+            "username": "用户名",
+            "bonusName": "红利名称",
+            "bonusType": "红利类型",
+            "claimedAmount": "领取金额",
+            "claimDate": "领取日期",
+            "expiryDate": "到期日期",
+            "status": "状态",
+            "loading": "正在加载红利领取记录...",
+            "empty": "未找到红利领取记录。"
+        },
+        "bonusTypes": {
+            "deposit_bonus": "存款红利",
+            "welcome_bonus": "欢迎红利",
+            "reload_bonus": "充值红利",
+            "cashback": "返现",
+            "free_spin": "免费旋转",
+            "referral_bonus": "推荐红利"
+        },
+        "bonusStatus": {
+            "pending": "待审批",
+            "approved": "已批准",
+            "rejected": "已拒绝",
+            "expired": "已过期",
+            "claimed": "已领取"
+        },
+        "validation": {
+            "usernameRequired": "用户名是必填项",
+            "bonusAmountRequired": "红利金额是必填项",
+            "bonusAmountPositive": "红利金额必须为正数",
+            "currencyRequired": "货币是必填项",
+            "turnoverMultiplierRequired": "流水倍数是必填项",
+            "turnoverMultiplierPositive": "流水倍数必须为正数",
+            "expiryDateRequired": "到期日期是必填项",
+            "gameAllowedRequired": "允许游戏是必填项"
+        }
+    },
+    "blacklistManagement": {
+        "message": {
+            "confirmLetter": "您确定要删除此黑名单项吗？"
+        }
+    },
+    "Validation": {
+        "Username": {
+            "required": "用户名是必填项"
+        },
+        "Type": {
+            "required": "类型是必填项"
+        },
+        "Amount": {
+            "required": "金额是必填项",
+            "invalid": "金额必须是有效的数字",
+            "positive": "金额必须为正数"
+        },
+        "CurrencyName": {
+            "required": "货币名称是必填项"
+        },
+        "WalletType": {
+            "required": "钱包类型是必填项"
+        },
+        "Reason": {
+            "required": "原因是必填项"
+        },
+        "CurrencyCode": {
+            "required": "货币代码是必填项"
+        },
+        "CurrencySymbol": {
+            "required": "货币符号是必填项"
+        },
+        "DecimalPlace": {
+            "required": "小数位数是必填项"
+        }
+    }
+}

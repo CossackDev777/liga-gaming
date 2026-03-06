@@ -1,0 +1,142 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+  --primary: #2463eb;
+  --card: #eeeeee;
+  --stroke: #e0e0e0;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-primary: var(--primary);
+  --color-card: var(--card);
+  --color-stroke: var(--stroke);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+/* @media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+} */
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+}
+
+.calendar-popover .p-datepicker {
+  width: 100% !important;
+  border: none !important;
+  box-shadow: none !important;
+}
+
+.calendar-popover .p-datepicker-calendar {
+  width: 100% !important;
+}
+
+.calendar-popover .p-datepicker table {
+  width: 100% !important;
+  table-layout: fixed !important;
+}
+
+.calendar-popover .p-datepicker table td {
+  width: 14.28% !important;
+  text-align: center !important;
+  padding: 8px 4px !important;
+}
+
+.calendar-popover .p-datepicker table th {
+  width: 14.28% !important;
+  text-align: center !important;
+  padding: 8px 4px !important;
+}
+
+.calendar-popover .p-datepicker .p-datepicker-calendar-container {
+  width: 100% !important;
+}
+
+.custom-calendar {
+  width: 100% !important;
+}
+.p-checkbox-box {
+  display: none !important;
+}
+
+/* Checkbox default styles */
+.p-checkbox .p-checkbox-box {
+  border: 1px solid #cbd5e1; /* Tailwind gray-300 */
+  width: 18px;
+  height: 18px;
+  background-color: #fff;
+}
+
+.p-checkbox {
+  all: unset; /* wipe all PrimeReact styles */
+}
+
+.p-checkbox input[type='checkbox'] {
+  all: unset;
+  appearance: checkbox; /* restore native look */
+  -webkit-appearance: checkbox;
+  -moz-appearance: checkbox;
+}
+
+/* Only for calendars inside .form-field-calendar */
+
+.form-field-calendar .p-datepicker {
+  @apply rounded-md border border-gray-400 p-2 shadow-md;
+}
+
+.form-field-calendar .p-datepicker-header {
+  @apply flex items-center justify-between px-4 py-2 font-sans;
+}
+
+.form-field-calendar .p-datepicker-title {
+  @apply text-center font-medium;
+}
+
+.form-field-calendar .p-datepicker-prev,
+.form-field-calendar .p-datepicker-next {
+  @apply cursor-pointer text-lg;
+}
+
+.form-field-calendar .p-datepicker-calendar thead th {
+  @apply px-2 py-1 font-bold text-black;
+}
+
+.form-field-calendar .p-datepicker-calendar td {
+  @apply h-10 w-10 text-center text-black;
+}
+
+.form-field-calendar .p-datepicker-calendar td span {
+  @apply inline-flex h-8 w-8 cursor-pointer items-center justify-center rounded-full;
+}
+
+.form-field-calendar .p-datepicker-calendar td span:hover {
+  @apply bg-gray-200;
+}
+
+.form-field-calendar .p-datepicker-calendar td.p-highlight span {
+  @apply bg-black text-white;
+}
+
+.bankbook-table .p-datatable-thead > tr > th {
+  justify-content: center !important;
+}
+
+.bankbook-table .p-datatable-thead > tr > th .p-column-header-content {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--700, #616161);
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+}

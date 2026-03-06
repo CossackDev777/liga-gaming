@@ -1,0 +1,155 @@
+/* Set font family and size for table */
+.p-datatable {
+  font-size: 14px;
+}
+
+.p-datatable-table{
+  border: 1px solid #e5e7eb;
+  border-radius: 15px;
+}
+
+/* Header background */
+.p-datatable .p-datatable-thead>tr>th {
+  background-color: #ddeeff;
+  font-weight: 600;
+  color: #374151;
+  /* padding: 12px; */
+  height: 50px;
+}
+
+/* Cell padding and borders */
+.p-datatable .p-datatable-tbody>tr>td {
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.p-column-header-content {
+  justify-content: start;
+  padding-left: 15px;
+  padding-right: 15px;
+}
+
+.custom-td-padding td[role="cell"] {
+  padding-left: 15px;
+  padding-right: 15px;
+}
+
+/* Wrapper padding & center alignment */
+.custom-pagination .p-paginator {
+  justify-content: center;
+  padding: 1rem 0;
+}
+
+/* Number buttons (1, 2, 3, ...) */
+.custom-pagination .p-paginator .p-paginator-page {
+  color: #6B7280;
+  font-size: 16px;
+  border: none;
+  background: transparent;
+  margin: 0 4px;
+}
+
+/* Active page */
+.custom-pagination .p-paginator .p-paginator-page.p-highlight {
+  font-weight: 600;
+  color: #0066FF;
+  border-radius: 8px;
+}
+
+/* Arrows */
+.custom-pagination .p-paginator .p-paginator-prev,
+.custom-pagination .p-paginator .p-paginator-next {
+  border: 1px solid #0066FF;
+  border-radius: 8px;
+  width: 28px;
+  height: 28px;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #0066FF;
+  background: transparent;
+}
+
+.custom-pagination .p-paginator .p-paginator-next {
+  margin-right: 20px;
+}
+
+.p-paginator-bottom.p-paginator.p-component {
+  justify-content: flex-end;
+  border-bottom-left-radius: 15px;
+  border-bottom-right-radius: 15px;
+  border-bottom: 1px solid #e5e7eb;
+  border-left: 1px solid #e5e7eb;
+  border-right: 1px solid #e5e7eb;
+  padding: 10px;
+
+}
+
+/* Arrow hover */
+.custom-pagination .p-paginator .p-paginator-prev:hover,
+.custom-pagination .p-paginator .p-paginator-next:hover {
+  background-color: #F0F8FF;
+}
+
+/* Ellipsis (...) */
+.custom-pagination .p-paginator .p-paginator-ellipsis {
+  margin: 0 6px;
+  color: #6B7280;
+}
+
+/* Wrapper */
+.p-dropdown.p-component.p-inputwrapper.p-inputwrapper-filled {
+  align-items: center;
+  height: 36px;
+  padding: 0 12px;
+  font-size: 14px;
+  border: 1px solid #D1D5DB;
+  /* Tailwind gray-300 */
+  border-radius: 8px;
+  color: #374151;
+  /* Tailwind gray-700 */
+  background-color: #fff;
+  box-shadow: none;
+}
+
+/* When focused */
+.p-dropdown.p-focus {
+  border-color: #0066FF;
+  /* Custom blue */
+  box-shadow: 0 0 0 2px rgba(0, 102, 255, 0.2);
+}
+
+/* Dropdown panel */
+.p-dropdown-panel {
+  border-radius: 8px;
+  border: 1px solid #D1D5DB;
+  background-color: #fff;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+/* Dropdown items */
+.p-dropdown-items .p-dropdown-item {
+  padding: 8px 12px;
+  font-size: 14px;
+  color: #374151;
+}
+
+/* Hover and selected item */
+.p-dropdown-items .p-dropdown-item.p-highlight,
+.p-dropdown-items .p-dropdown-item:hover {
+  background-color: #F0F8FF;
+  color: #0066FF;
+}
+
+/* Target sort icon or container */
+[data-pc-section="sort"] {
+  color: #2463EB;
+  padding-left: 10px;
+}
+
+.p-dropdown-label.p-inputtext {
+  padding-right: 10px
+}
+.p-paginator-page.p-paginator-element.p-link{
+  padding: 5px;
+}

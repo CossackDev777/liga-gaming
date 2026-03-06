@@ -1,0 +1,980 @@
+{
+    "sidebarItems": {
+        "website": "Website",
+        "domainManagement": "Domain Management",
+        "cloudflareDomain": "Cloudflare Domain",
+        "cloudflareManagement": "Cloudflare Management",
+        "tenantManagement": "Tenant Management",
+        "themeManagement": "Theme Management",
+        "agentManagement": "Agent Management",
+        "ptconfiguration": "PT Configuration",
+        "settings": "Settings",
+        "users": "Users",
+        "userManagement": "Users Management",
+        "adminManagement": "Admin Management",
+        "permissionConfiguration": "Permission Configuration",
+        "roleTemplateManagement": "Role Template Management",
+        "permissionTemplate": "Permission Template",
+        "notificationTemplateManagement": "Notification Template Management",
+        "userSettings": "Settings",
+        "payment": "Payment",
+        "gatewayManagement": "Gateway Management",
+        "gatewayConfiguration": "Gateway Configuration",
+        "paymentLogs": "Payment Logs",
+        "bankBookManagement": "Bank Book Record",
+        "withdrawalManagement": "Withdrawal Management",
+        "withdrawalRequest": "Withdrawal Request",
+        "depositAndWithdrawalReports": "Deposit and Withdrawal Reports",
+        "depositRequest": "Deposit Request",
+        "bankConfiguration": "Bank Configuration",
+        "bankManagement": "Bank Management",
+        "transactionWallet": "Transaction Wallet",
+        "walletAdjustment": "Wallet Adjustment",
+        "currencies": "Currencies",
+        "transactionManagement": "Transaction Management",
+        "tenantWalletManagement": "Tenant Wallet Management",
+        "adminWalletOperation": "Admin Wallet Operation",
+        "promotionreward": "Promotion & Reward",
+        "affiliate": "Affiliate",
+        "aggregator": "Aggregator",
+        "notification": "Notification",
+        "announcementcms": "Announcement CMS",
+        "announcementManagement": "Announcement Management",
+        "contentManagement": "Content Management",
+        "vipSystemConfiguration": "VIP System Configuration",
+        "configurationManagement": "Configuration Management",
+        "websiteHeaderManagement": "Website Header Management",
+        "seoConfiguration": "SEO Configuration",
+        "contactUsLinkManagement": "Contact Us Link Management",
+        "paymentMethodManagement": "Payment Method Management",
+        "notificationAndTemplate": "Notification And Template",
+        "notificationLogoImageConfiguration": "Notification Logo Image Configuration",
+        "cmsManagement": "CMS Configuration Management",
+        "riskfraudservice": "Risk & Fraud Service",
+        "blacklistManagement": "Black List Management",
+        "kycManagement": "KYC Management",
+        "auditLogs": "Audit Logs",
+        "promotionManagement": "Promotion Management",
+        "bonusManagement": "Bonus Management",
+        "vipConfiguration": "VIP Configuration",
+        "sportsAndLiveCasinoConfiguration": "Sports & Live Casino Configuration",
+        "gameConfigurationManagement": "Game Configuration Management",
+        "gameProviderConfiguration": "Game Provider Configuration",
+        "reports": "Reports",
+        "gameRTPProviderPerformance": "Game RTP and Provider Performance",
+        "dailyGGRReport": "Daily GGR Report (Multi Currency)",
+        "dailyNGRReport": "Daily NGR Report (Multi Currency)",
+        "dailyNGRBreakdown": "Daily Summary Multi-Currency NGR Calculation Breakdown",
+        "monthlyDetailedBonusCostBreakdownUSD": "Monthly Detailed Bonus Cost Breakdown (USD)",
+        "affiliateCommissionPerformanceReport": "Affiliate Commission And Profit Sharing Reports Monthly",
+        "referralCommissionAndProfitSharingReportsMonthly": "Referral Commission and Profit Sharing Reports Monthly",
+        "promotionBonusClaimandReleaseReportMonthly": "Promotion/Bonus Claim and Release Report Monthly",
+        "multiLevelAffiliateStructureMonthlyReport": "Multi-Level Affiliate Structure Monthly Report",
+        "monthlyTrafficSourcePerformance": "Monthly Traffic Source Performance",
+        "operatorPlayerBetHistory": "Player Bet History Report",
+        "cashRebateBackTransactionReview": "Cash Rebate Back Transaction Review"
+    },
+    "NotFoundPage": {
+        "message": "404 - Page not found"
+    },
+    "FilterWrapper": {
+        "searchPlaceholder": "Search Filter",
+        "cancelButton": "Cancel",
+        "applyButton": "Apply"
+    },
+    "FilterComponents": {
+        "dateTimePlaceholder": "Pick date & time",
+        "datePlaceholder": "Pick date",
+        "dateRangePlaceholder": "Pick date range",
+        "searchPlaceholder": "Search..."
+    },
+    "Components": {
+        "ViewOption": {
+            "title": "View option"
+        },
+        "SearchBar": {
+            "placeholder": "Search"
+        }
+    },
+    "users": {
+        "title": "title"
+    },
+    "cloudflareManagement": {
+        "title": "Cloudflare Management",
+        "toast": {
+            "managementDeleteSuccess": "Management deleted successfully",
+            "managementDeleteError": "Failed to delete Management",
+            "addAPIKeySuccess": "API Key added successfully",
+            "failedToAddAPIKey": "Failed to add API Key",
+            "failedToAddCloudflareAccount": "Failed to add Cloudflare account",
+            "successfullyDeletedCloudflareAccount": "Cloudflare account deleted successfully",
+            "failedToDeleteCloudflareAccount": "Failed to delete Cloudflare account"
+        },
+        "message": {
+            "confirmLetter": "Are you sure you want to delete this Cloudflare Account?"
+        },
+        "modal": {
+            "title": "Add Cloudflare Account",
+            "discard_btn": "Discard",
+            "add_btn": "Add",
+            "submitting": "Submitting..."
+        },
+        "inputfield": {
+            "placeholder": "Enter Cloudflare API Key",
+            "error": "API Key is required"
+        },
+        "status": {
+            "actived": "Actived",
+            "inactived": "Inactived"
+        }
+    },
+    "domainManagement": {
+        "addTitle": "Add Domain",
+        "editTitle": "Edit Domain",
+        "placeholderDomain": "Enter Domain",
+        "toast": {
+            "domainAddSuccess": "Domain added successfully",
+            "domainEditSuccess": "Domain edited successfully",
+            "domainDeleteSuccess": "Domain deleted successfully",
+            "domainDeleteError": "Failed to delete domain",
+            "domainSubmitFailed": "Failed to submit domain"
+        },
+        "message": {
+            "confirmLetter": "Are you sure you want to delete this domain?"
+        },
+        "domainType": {
+            "primary": "Primary",
+            "affiliate": "Affiliate"
+        },
+        "modal": {
+            "addTitle": "Add Domain",
+            "editTitle": "Edit Domain",
+            "discard_btn": "Discard",
+            "add_btn": "Add",
+            "edit_btn": "Edit",
+            "submitting": "Submitting...",
+            "save_btn": "Save Change"
+        },
+        "inputfield": {
+            "title": {
+                "domainName": "Domain Name",
+                "domainType": "Type",
+                "cloudflareAccount": "Select Cloudflare Account",
+                "defaultAffiliateCode": "Default Affiliate Code",
+                "redirectURL": "Redirect URL",
+                "enterCode": "Enter Code",
+                "optional": "Optional",
+                "allowedCountries": "Country Accessibility"
+            },
+            "placeholder": {
+                "domainName": "Enter domain name",
+                "domainType": "Select domain type",
+                "cloudflare": "Select account",
+                "defaultAffiliateCode": "Enter code",
+                "allowedCountries": "Select country"
+            },
+            "error": {
+                "domainNameRequired": "Domain name is required",
+                "domainTypeRequired": "Domain type is required",
+                "cloudflareRequired": "Cloudflare account is required",
+                "countries": "At least one country is required",
+                "invalidURL": "Invalid URL format"
+            },
+            "typeOptions": {
+                "primary": "Primary",
+                "affiliate": "Affiliate"
+            }
+        }
+    },
+    "affiliate": {
+        "title": "Affiliate Report"
+    },
+    "tenantManagement": {
+        "addTitle": "Add Tenant",
+        "editTitle": "Edit Tenant",
+        "placeholderDomain": "Enter Tenant",
+        "toast": {
+            "tenantAddSuccess": "Tenant added successfully",
+            "tenantAdFailed": "Failed to Add Sub Tenant",
+            "tenantEditSuccess": "Tenant edited successfully",
+            "tenantDeleteSuccess": "Tenant deleted successfully",
+            "tenantDeleteError": "Failed to delete Tenant",
+            "tenantSubmitFailed": "Failed to submit Tenant",
+            "editPtTemplateSuccess": "Pt Template edited successfully",
+            "failedEditPtTemplateAPIKey": "",
+            "failedToEditPtTemplate": "",
+            "DepositFailed": "Deposit Failed",
+            "WithdrawFailed": "Withdraw Failed",
+            "DepositSuccess": "Deposit Success",
+            "WithdrawSuccess": "Withdraw Success",
+            "TransferFailed": "Transfer Failed",
+            "ptTemplateSubmitSuccess": "PT Template submitted successfully",
+            "ptTemplateSubmitFailed": "Failed to submit PT Template"
+        },
+        "filter": {
+            "title": "Sub Tenant Filter"
+        },
+        "message": {
+            "confirmLetter": "Are you sure you want to delete this Tenant?"
+        },
+        "modal": {
+            "addTitle": "Add Sub Tenant",
+            "addProvider": "Add Provider",
+            "editTitle": "Edit Tenant",
+            "discard_btn": "Cancel",
+            "add_btn": "Create",
+            "save_btn": "Save",
+            "save_change_btn": "Save Change",
+            "done_btn": "Done",
+            "submitting": "Submitting...",
+            "ptTemplate": "PT Template",
+            "balance": "Balance Transfer",
+            "depositAmount": "Enter Deposit Amount",
+            "deposit": "Transfer In",
+            "withdraw": "Transfer Out",
+            "confirmTransfer": "Confirm Transfer",
+            "enterAmount": "Enter Transfer Amount"
+        },
+        "inputfield": {
+            "title": {
+                "UserName": "UserName",
+                "AccountNickname": "AccountNickname",
+                "CountryTimezone": "Country Timezone",
+                "Currency": "Currency",
+                "Password": "Password",
+                "TenantCode": "Tenant Code",
+                "PT%Template": "PT Template",
+                "redirectURL": "Whitelist IP for Login",
+                "whitelistIP": "Whitelist IP for Login",
+                "optional": "Optional",
+                "add_currency": "Add Currency",
+                "language": "Language"
+            },
+            "placeholder": {
+                "UserName": "UserName",
+                "AccountNickname": "AccountNickname",
+                "cloudflareAccount": "Select Cloudflare Account",
+                "Password": "Password",
+                "redirectURL": "Whitelist IP for Login",
+                "tenantCode": "Tenant Code",
+                "CountryTimezone": "Select Country/Timezone",
+                "Currency": "Select Currency",
+                "TenantCode": "Enter Tenant Code",
+                "PTTemplate": "Enter PT Template",
+                "templateName": "Enter Name",
+                "description": "Description",
+                "language": "Select Language"
+            },
+            "error": {
+                "usernameRequired": "Username is required",
+                "nicknameRequired": "Nickname is required",
+                "countryTimezoneRequired": "Country/Timezone is required",
+                "currencyRequired": "Currency is required",
+                "passwordRequired": "Password is required",
+                "tenantCodeRequired": "Tenant Code is required",
+                "ptTemplateRequired": "PT Template is required",
+                "whitelistIpRequired": "Whitelist IP is required",
+                "amountRequired": "Amount is required",
+                "templateNameRequired": "Template Name is required",
+                "descriptionRequired": "Description is required"
+            },
+            "CountryTimezoneOptions": {
+                "countrytimezone_domain": "Country/Timezone",
+                "affiliate_domain": "Affiliate",
+                "agent_domain": "Agent"
+            },
+            "typeOptions": {
+                "CST": "CST"
+            },
+            "PTTemplateoptions": {
+                "pragmatic_play": "Pragmatic Play",
+                "evolution": "Evolution Gaming",
+                "afb_sports": "AFB Sports",
+                "ibc_sports": "IBC Sports",
+                "jili": "JILI",
+                "pg_soft": "PG Soft"
+            }
+        },
+        "systemAccess": {
+            "promotion_enabled": "Promotion",
+            "vip_system_enabled": "Vip System",
+            "affiliate_enabled": "Affiliate",
+            "achievement_enabled": "Achievement",
+            "rebate_enabled": "Rebate",
+            "cashback_enabled": "Cashback",
+            "referral_enabled": "Referral",
+            "discard_btn": "Discard",
+            "save_change_btn": "Save Change",
+            "submitting": "Submitting...",
+            "toast": {
+                "systemAccessUpdateSuccess": "System Access updated successfully",
+                "systemAccessUpdateFailed": "Failed to update System Access"
+            }
+        }
+    },
+    "ptManagement": {
+        "title": "PT Template",
+        "addButtonTitle": "+ Create Template",
+        "modal": {
+            "ptTemplate": "Create PT Template",
+            "ptTemplateName": "Template Name",
+            "ptTemplateDescription": "Description",
+            "ptTemplateJson": "PT JSON",
+            "editPtTemplate": "Edit PT Template",
+            "addTitle": "Add Tenant",
+            "addProvider": "Add Provider",
+            "editTitle": "Edit Tenant",
+            "discard_btn": "Cancel",
+            "add_btn": "Create",
+            "save_btn": "Save",
+            "edit_btn": "Edit",
+            "save_change_btn": "Save Change",
+            "done_btn": "Done",
+            "submitting": "Submitting...",
+            "saving": "Saving...",
+            "balance": "Tenant balance",
+            "depositAmount": "Enter Deposit Amount",
+            "deposit": "Transfer In",
+            "withdraw": "Transfer Out",
+            "confirmTransfer": "Confirm Transfer"
+        },
+        "toast": {
+            "ptTemplateSubmitSuccess": "PT Template submitted successfully",
+            "ptTemplateAddSuccess": "PT Template added successfully",
+            "ptTemplateAddFailed": "PT Template edited successfully",
+            "ptTemplateDeleteSuccess": "PT Template deleted successfully",
+            "ptTemplateDeleteFailed": "Failed to delete PT Template",
+            "ptTemplateUpdateSuccess": "PT Template updated successfully",
+            "ptTemplateUpdateFailed": "Failed to update PT Template",
+            "ptTemplateSubmitFailed": "Failed to submit PT Template"
+        },
+        "inputfield": {
+            "title": {
+                "UserName": "UserName",
+                "AccountNickname": "AccountNickname",
+                "CountryTimezone": "Country Timezone",
+                "Currency": "Currency",
+                "Password": "Password",
+                "TenantCode": "Tenant Code",
+                "PT%Template": "PT Template",
+                "redirectURL": "Whitelist IP for Login",
+                "whitelistIP": "Whitelist IP for Login",
+                "optional": "Optional",
+                "add_currency": "Add Currency"
+            },
+            "placeholder": {
+                "UserName": "UserName",
+                "AccountNickname": "AccountNickname",
+                "cloudflareAccount": "Select Cloudflare Account",
+                "Password": "Password",
+                "redirectURL": "Whitelist IP for Login",
+                "tenantCode": "Tenant Code",
+                "CountryTimezone": "Select Country/Timezone",
+                "Currency": "Select Currency",
+                "TenantCode": "Enter Tenant Code",
+                "PTTemplate": "Enter PT Template",
+                "templateName": "Enter Name",
+                "description": "Description",
+                "json": "JSON"
+            },
+            "error": {
+                "usernameRequired": "Username is required",
+                "nicknameRequired": "Nickname is required",
+                "countryTimezoneRequired": "Country/Timezone is required",
+                "currencyRequired": "Currency is required",
+                "passwordRequired": "Password is required",
+                "tenantCodeRequired": "Tenant Code is required",
+                "ptTemplateRequired": "PT Template is required",
+                "whitelistIpRequired": "Whitelist IP is required",
+                "amountRequired": "Amount is required",
+                "templateNameRequired": "Template Name is required",
+                "descriptionRequired": "Description is required"
+            },
+            "CountryTimezoneOptions": {
+                "countrytimezone_domain": "Country/Timezone",
+                "affiliate_domain": "Affiliate",
+                "agent_domain": "Agent"
+            },
+            "typeOptions": {
+                "CST": "CST"
+            },
+            "PTTemplateoptions": {
+                "pragmatic_play": "Pragmatic Play",
+                "evolution": "Evolution Gaming",
+                "afb_sports": "AFB Sports",
+                "ibc_sports": "IBC Sports",
+                "jili": "JILI",
+                "pg_soft": "PG Soft"
+            }
+        }
+    },
+    "themeManagement": {
+        "title": "Theme Management",
+        "addButtonTitle": "+ Create Theme",
+        "inputfield": {
+            "error": {
+                "name": "Name is required",
+                "cloudfrontOriginDomain": "Cloudfront Origin Domain is required",
+                "cloudfrontDistributionId": "Cloudfront Distribution Id is required",
+                "description": "Description is required",
+                "cloudfront_origin_domain": "Cloudfront Origin Domain is required"
+            },
+            "placeholder": {
+                "name": "Enter Name",
+                "cloudfrontOriginDomain": "Enter Domain",
+                "cloudfrontDistributionId": "Enter Id",
+                "description": "Description"
+            }
+        },
+        "modal": {
+            "title": "New Theme",
+            "discard_btn": "Discard",
+            "add_btn": "Add",
+            "submitting": "Submitting..."
+        },
+        "toast": {
+            "addThemeSuccess": "Theme added successfully",
+            "failedToAddTheme": "Failed to Add Theme",
+            "updateThemeSuccess": "Theme updated successfully",
+            "updateThemeFailed": "Failed to update theme",
+            "deleteThemeSuccess": "Theme deleted successfully",
+            "deleteThemeFailed": "Failed to delete theme"
+        },
+        "edit": {
+            "cloudfrontOriginDomain": "Cloudfront Origin Domain",
+            "description": "Description",
+            "discard_btn": "Discard",
+            "save_btn": "Save Change"
+        }
+    },
+    "agentManagement": {
+        "title": "Agent Management",
+        "addButtonTitle": "+ Add Agent",
+        "inputfield": {
+            "title": {
+                "agentCode": "Agent Code",
+                "emailAddress": "Email Address",
+                "initialBalance": "Initial Balance",
+                "agentUsername": "Agent Username",
+                "whitelistIps": "Whitelist IP",
+                "agentName": "Agent Name",
+                "contactNumber": "Contact Number",
+                "ptTemplate": "PT% Template",
+                "agentPassword": "Agent Password"
+            },
+            "placeholder": {
+                "agentCode": "Enter Code",
+                "emailAddress": "Email Address",
+                "initialBalance": "0.00",
+                "agentUsername": "Agent Username",
+                "whitelistIps": "",
+                "agentName": "Agent Name",
+                "contactNumber": "Contact Number",
+                "ptTemplate": "PT% Template",
+                "agentPassword": "Agent Password"
+            },
+            "error": {
+                "agentCodeRequired": "Agent Code is required",
+                "agentNameRequired": "Agent Name is required",
+                "agentEmailRequired": "Email Address is required",
+                "agentEmailInvalid": "Email Address must be a valid email type",
+                "agentPhoneRequired": "Contact Number is required",
+                "agentPhoneInvalid": "Contact Number must be a valid phone type",
+                "initialBalanceType": "Initial balance must be a valid number",
+                "initialBalanceRequired": "Initial Balance is required",
+                "initialCurrencyRequired": "Currency is required",
+                "ptTemplateRequired": "PT% Template is required",
+                "initialBalanceMin": "Initial Balance must be greater than or equal to 0",
+                "agentUsernameRequired": "Agent Username is required",
+                "agentPasswordRequired": "Agent Password is required"
+            }
+        },
+        "modal": {
+            "addAgent": {
+                "title": "Add Agent"
+            },
+            "discard_btn": "Discard",
+            "create_btn": "Create",
+            "save_change_btn": "Save Change",
+            "submitting": "Submitting..."
+        },
+        "toast": {
+            "agentAddSuccess": "Agent added successfully",
+            "agentAddFailed": "Failed to Add Agent",
+            "agentEditSuccess": "Agent updated successfully",
+            "agentEditFailed": "Failed to update Agent"
+        }
+    },
+    "WalletAdjustment": {
+        "title": "Manual Wallet Adjustment",
+        "addButton": "Manual Adjustment",
+        "searchPlaceholder": "Search by Username",
+        "filterButton": "Filter",
+        "Table": {
+            "transactionId": "Transaction ID",
+            "username": "Username",
+            "type": "Type",
+            "amountAndCurrency": "Amount and Currency",
+            "walletType": "Wallet Type",
+            "balanceBeforeAfter": "Balance Before & After",
+            "reason": "Reason",
+            "reference": "Reference",
+            "createdByName": "Created By",
+            "transactionDate": "Transaction Date",
+            "loading": "Loading adjustments...",
+            "empty": "No adjustments found."
+        },
+        "AddModal": {
+            "title": "Create Adjustment",
+            "usernameLabel": "Username",
+            "usernamePlaceholder": "Search username",
+            "typeLabel": "Type",
+            "amountLabel": "Amount",
+            "amountPlaceholder": "Enter Amount",
+            "currencyNameLabel": "Currency Name",
+            "walletTypeLabel": "Wallet Type",
+            "reasonLabel": "Reason",
+            "referenceLabel": "Reference (Opt)",
+            "cancelButton": "Cancel",
+            "saveButton": "Create Adjustment",
+            "savingButton": "Creating...",
+            "hasErrors": "Please correct the errors above."
+        },
+        "Filter": {
+            "title": "Manual Wallet Adjustment",
+            "subtitle": "All available filters",
+            "dateLabel": "Date",
+            "currencyLabel": "Currency",
+            "currencyPlaceholder": "Selected currencies...",
+            "typeLabel": "Type",
+            "typePlaceholder": "Select Type...",
+            "searchByUserIdLabel": "Search by User ID",
+            "createdByLabel": "Created by"
+        },
+        "SpecialWords": {
+            "Type": {
+                "withdrawal": "Withdrawal",
+                "deposit": "Deposit"
+            },
+            "WalletType": {
+                "main": "Main",
+                "bonus": "Bonus"
+            }
+        }
+    },
+    "CurrenciesManagement": {
+        "title": "Currencies",
+        "addButton": "Add Currency",
+        "searchPlaceholder": "Search by Currency Code or Name",
+        "filterButton": "Filter",
+        "Table": {
+            "currency": "Currency",
+            "currencyName": "Currency Name",
+            "symbol": "Symbol",
+            "network": "Network",
+            "decimalPlaces": "Decimal Places",
+            "exchangeRate": "Exchange Rate",
+            "lastUpdateTime": "Last Update Time",
+            "volume": "24h Volume",
+            "count": "24h Count",
+            "status": "Status",
+            "actions": "Actions",
+            "loading": "Loading currencies...",
+            "empty": "No currencies found."
+        },
+        "Modal": {
+            "addTitle": "Add Currency",
+            "editTitle": "Edit Currency",
+            "currencyCodeLabel": "Currency Code",
+            "currencyCodePlaceholder": "Select currency code",
+            "loadingCurrencies": "Loading currencies...",
+            "currencyNameLabel": "Currency Name",
+            "currencyNamePlaceholder": "Enter currency name (e.g.: US Dollar)",
+            "currencySymbolLabel": "Currency Symbol",
+            "currencyAutoUpdateActive": "Active",
+            "currencyAutoUpdateInactive": "Inactive",
+            "currencySymbolPlaceholder": "Enter currency symbol (e.g.: $)",
+            "decimalPlaceLabel": "Decimal Place",
+            "decimalPlacePlaceholder": "Select decimal place",
+            "active": "Active",
+            "inactive": "Inactive",
+            "cancelButton": "Cancel",
+            "saveButton": "Save",
+            "updateButton": "Update",
+            "savingButton": "Saving...",
+            "hasErrors": "Please correct the errors above."
+        },
+        "Filter": {
+            "title": "Currency Management Filter",
+            "subtitle": "All available filters",
+            "currenciesLabel": "Currencies",
+            "currenciesPlaceholder": "Selected currencies...",
+            "statusLabel": "Status",
+            "typeLabel": "Type"
+        },
+        "SpecialWords": {
+            "Status": {
+                "active": "Active",
+                "inactive": "Inactive"
+            },
+            "Type": {
+                "fiat": "Fiat",
+                "crypto": "Crypto"
+            },
+            "notApplicable": "N/A"
+        }
+    },
+    "TransactionManagement": {
+        "title": "Transaction Management",
+        "searchPlaceholder": "Search by Username",
+        "filterButton": "Filter",
+        "Table": {
+            "transactionId": "Transaction ID",
+            "username": "Username",
+            "contact": "Contact",
+            "tags": "Tags",
+            "amountAndCurrency": "Amount & Currency",
+            "walletType": "Wallet Type",
+            "balanceBeforeAfter": "Balance Before & After",
+            "date": "Created & Completed Time",
+            "createdDate": "Created: {date}",
+            "completedDate": "Completed: {date}",
+            "loading": "Loading transactions...",
+            "empty": "No transactions found."
+        },
+        "Filter": {
+            "title": "Transaction Management Filter",
+            "subtitle": "All available filters",
+            "dateLabel": "Date Range",
+            "currencyLabel": "Currency",
+            "currencyPlaceholder": "Selected currencies...",
+            "transactionTypeLabel": "Transaction Type",
+            "transactionTypePlaceholder": "Select transaction type...",
+            "statusLabel": "Status",
+            "statusPlaceholder": "Select status...",
+            "walletTypeLabel": "Wallet Type",
+            "walletTypePlaceholder": "Select wallet type..."
+        },
+        "SpecialWords": {
+            "Type": {
+                "withdrawal": "Withdrawal",
+                "deposit": "Deposit",
+                "correction": "Correction",
+                "bet": "Bet",
+                "win": "Win",
+                "adjustment": "Adjustment",
+                "transfer": "Transfer",
+                "refund": "Refund",
+                "bonus": "Bonus"
+            },
+            "WalletType": {
+                "main": "Main",
+                "bonus": "Bonus"
+            },
+            "Status": {
+                "completed": "Completed",
+                "pending": "Pending",
+                "failed": "Failed",
+                "processing": "Processing",
+                "cancelled": "Cancelled"
+            }
+        }
+    },
+    "TenantWalletManagement": {
+        "title": "Tenant Wallet Management",
+        "loading": "Loading balances...",
+        "BalanceCard": {
+            "totalBalance": "Total Balance"
+        }
+    },
+    "AdminWalletOperation": {
+        "title": "Admin Wallet Operation",
+        "searchPlaceholder": "Search by Admin Name",
+        "filterButton": "Filter",
+        "Table": {
+            "tenantName": "Tenant Name",
+            "type": "Type",
+            "adminName": "Admin Name",
+            "amountAndCurrency": "Amount & Currency",
+            "balanceBeforeAfter": "Balance Before & After",
+            "createdBy": "Created By",
+            "createdAt": "Created At",
+            "loading": "Loading operations...",
+            "empty": "No admin wallet transfers found."
+        },
+        "Filter": {
+            "title": "Admin Wallet Operation Filter",
+            "subtitle": "All available filters",
+            "dateRangeLabel": "Date Range",
+            "currencyLabel": "Currency",
+            "currencyPlaceholder": "Selected currencies...",
+            "directionLabel": "Direction"
+        },
+        "SpecialWords": {
+            "Direction": {
+                "adminToTenant": "Admin to Tenant",
+                "tenantToAdmin": "Tenant to Admin"
+            },
+            "Status": {
+                "completed": "Completed",
+                "failed": "Failed",
+                "pending": "Pending"
+            }
+        }
+    },
+    "confirmDialog": {
+        "Cancel": "cancel",
+        "Ok": "ok",
+        "Discard": "Discard",
+        "Delete": "Delete"
+    },
+    "deleteDialog": {
+        "title": "Are you sure you want to delete this item?",
+        "description": "This action cannot be undone.",
+        "confirm": "Delete",
+        "cancel": "Discard"
+    },
+    "ConfirmCloseModal": {
+        "title": "Confirm Close",
+        "message": "You have unsaved changes. Are you sure you want to discard?",
+        "confirm": "Ok",
+        "cancel": "Cancel"
+    },
+    "promotionManagement": {
+        "createPromotion": "Create Promotion",
+        "filter": "Filter"
+    },
+    "bonusManagement": {
+        "title": "Bonus Management",
+        "createBonus": "Create Bonus",
+        "filter": "Filter",
+        "tabs": {
+            "pendingApproval": "Pending Approval Bonus",
+            "bonusClaim": "Bonus Claim"
+        },
+        "createBonusModal": {
+            "title": "Create Bonus",
+            "usernameLabel": "Username",
+            "usernamePlaceholder": "Enter username",
+            "bonusAmountLabel": "Bonus Amount",
+            "bonusAmountPlaceholder": "Enter bonus amount",
+            "currencyLabel": "Currency",
+            "currencyPlaceholder": "Enter currency (e.g., USD)",
+            "turnoverMultiplierLabel": "Turnover Multiplier",
+            "turnoverMultiplierPlaceholder": "Enter turnover multiplier",
+            "expiryDateLabel": "Expiry Date",
+            "gameAllowedLabel": "Game Allowed",
+            "gameAllowedPlaceholder": "Enter allowed games",
+            "reasonLabel": "Reason",
+            "reasonPlaceholder": "Enter reason (optional)",
+            "referenceIdLabel": "Reference ID",
+            "referenceIdPlaceholder": "Enter reference ID (optional)",
+            "cancelButton": "Cancel",
+            "createButton": "Create Bonus"
+        },
+        "pendingApprovalTable": {
+            "bonusId": "Bonus ID",
+            "username": "Username",
+            "userTags": "User Tags",
+            "bonusType": "Bonus Type",
+            "amount": "Amount",
+            "status": "Status",
+            "requestDate": "Request Date",
+            "action": "Action",
+            "reviewButton": "Review",
+            "loading": "Loading pending bonuses...",
+            "empty": "No pending bonuses found."
+        },
+        "bonusClaimTable": {
+            "username": "Username",
+            "bonusName": "Bonus Name",
+            "bonusType": "Bonus Type",
+            "claimedAmount": "Claimed Amount",
+            "claimDate": "Claim Date",
+            "expiryDate": "Expiry Date",
+            "status": "Status",
+            "loading": "Loading bonus claims...",
+            "empty": "No bonus claims found."
+        },
+        "bonusTypes": {
+            "deposit_bonus": "Deposit Bonus",
+            "welcome_bonus": "Welcome Bonus",
+            "reload_bonus": "Reload Bonus",
+            "cashback": "Cashback",
+            "free_spin": "Free Spin",
+            "referral_bonus": "Referral Bonus"
+        },
+        "bonusStatus": {
+            "pending": "Pending",
+            "approved": "Approved",
+            "rejected": "Rejected",
+            "expired": "Expired",
+            "claimed": "Claimed"
+        },
+        "validation": {
+            "usernameRequired": "Username is required",
+            "bonusAmountRequired": "Bonus Amount is required",
+            "bonusAmountPositive": "Bonus Amount must be positive",
+            "currencyRequired": "Currency is required",
+            "turnoverMultiplierRequired": "Turnover Multiplier is required",
+            "turnoverMultiplierPositive": "Turnover Multiplier must be positive",
+            "expiryDateRequired": "Expiry Date is required",
+            "gameAllowedRequired": "Game Allowed is required"
+        }
+    },
+    "blacklistManagement": {
+        "message": {
+            "confirmLetter": "Are you sure you want to delete this blacklist item?"
+        }
+    },
+    "Settings": {
+        "modal": {
+            "created_at": "Created at: {date}",
+            "updated_at": "Updated at: {date}",
+            "status": "Status",
+            "configuration": "Configuration",
+            "country_timezone": "Country Timezone",
+            "root_admin_pass": "Root Admin Password",
+            "whitelist_ip": "Whitelist IP for Login",
+            "add_ip_address": "+ Add IP Address",
+            "theme_configuration": "Theme Configuration",
+            "theme_selection": "Theme Selection",
+            "primary": "Primary Color",
+            "secondary": "Secondary Color",
+            "accent": "Accent Color",
+            "background": "Background Color",
+            "text": "Text Color",
+            "system_access": "System Access",
+            "currencies": "Currencies",
+            "game_settings": "Game Settings",
+            "primary_currency": "Primary Currency",
+            "pt_template": "PT Template",
+            "pt_percentage": "PT Percentage",
+            "configuration_logs": "Configuration Logs",
+            "save_change_btn": "Save Change",
+            "discard_btn": "Discard",
+            "submitting": "Submitting...",
+            "loading": "Loading..."
+        },
+        "table": {
+            "datetime": "Date & Time",
+            "action": "Action",
+            "performed_by": "Performed By",
+            "details": "Details",
+            "ip_address": "IP Address",
+            "loading": "Loading...",
+            "no_logs": "No configuration logs found"
+        },
+        "actions": {
+            "UPDATE_TENANT_LANGUAGES": "Update Languages",
+            "UPDATE_TENANT_BRANDING": "Update Branding",
+            "UPDATE_SYSTEM_ACCESS": "Update System Access",
+            "UPDATE_TENANT_COLORS": "Update Colors",
+            "UPDATE_TENANT_THEME": "Update Theme",
+            "UPDATE_TENANT_CURRENCIES": "Update Currencies",
+            "UPDATE_PT_TEMPLATE": "Update PT Template",
+            "UPDATE_TENANT_COUNTRY": "Update Country",
+            "UPDATE_TENANT_TIMEZONE": "Update Timezone",
+            "UPDATE_WHITELISTED_IPS": "Update Whitelisted IPs"
+        },
+        "toast": {
+            "settingsUpdateSuccess": "Settings updated successfully",
+            "settingsUpdateFailed": "Failed to update settings"
+        }
+    },
+    "announcementManagement": {
+        "title": "Announcement Management",
+        "addButtonTitle": "+ Add Announcement",
+        "modal": {
+            "add_btn": "Add",
+            "discard_btn": "Discard",
+            "submitting": "Submitting...",
+            "announcementAddTitle": "Create Announcement"
+        },
+        "inputfield": {
+            "title": {
+                "targetPlatform": "Target Platform",
+                "language": "Language",
+                "title": "Title",
+                "activeTime": "Active Time",
+                "uploadImage": "Upload Image",
+                "includeButton": "Include Button"
+            },
+            "placeholder": {
+                "title": "Enter title",
+                "startDate": "Start Date",
+                "endDate": "End Date",
+                "btnText": "Button Text",
+                "btnUrl": "Button URL"
+            }
+        },
+        "toast": {
+            "announcementDeleteSuccess": "Announcement deleted successfully",
+            "announcementEditSuccess": "Announcement successfully edited",
+            "announcementDeleteError": "Failed to delete announcement",
+            "announcementSubmitFailed": "Failed to submit announcement",
+            "announcementAddSuccess": "Announcement added successfully",
+            "announcementEditFailed": "Failed to edit announcement",
+            "announcementStatusEditFailed": "Failed to edit announcement status"
+        },
+        "message": {
+            "confirmLetter": "Are you sure you want to delete this announcement?"
+        }
+    },
+    "contentManagement": {
+        "title": "Content Management",
+        "addfixcontent": "Add Fix Content",
+        "addspecicontent": "Add Specific Content",
+        "message": {
+            "confirmLetter": "Are you sure you want to delete this fix-content?"
+        },
+        "toast": {
+            "fixcontentDeleteSuccess": "Fix Content deleted successfully",
+            "fixcontentEditSuccess": "Fix Content successfully edited",
+            "fixcontentDeleteError": "Failed to delete fixcontent",
+            "fixcontentSubmitFailed": "Failed to submit fixcontent",
+            "fixcontentAddSuccess": "Fix Content added successfully",
+            "fixcontentEditFailed": "Failed to edit Fix Content",
+            "fixcontentStatusEditFailed": "Failed to edit Fix Content status"
+        }
+    },
+    "vipSystemConfiguration": {
+        "title": "Vip System Configuration",
+        "addButtonTitle": "+ Add Content"
+    },
+    "Validation": {
+        "Username": {
+            "required": "Username is required"
+        },
+        "Type": {
+            "required": "Type is required"
+        },
+        "Amount": {
+            "required": "Amount is required",
+            "invalid": "Amount must be a valid number",
+            "positive": "Amount must be positive"
+        },
+        "CurrencyName": {
+            "required": "Currency Name is required"
+        },
+        "WalletType": {
+            "required": "Wallet Type is required"
+        },
+        "Reason": {
+            "required": "Reason is required"
+        },
+        "CurrencyCode": {
+            "required": "Currency Code is required"
+        },
+        "CurrencySymbol": {
+            "required": "Currency Symbol is required"
+        },
+        "DecimalPlace": {
+            "required": "Decimal Place is required"
+        }
+    },
+    "toast": {
+        "loginRequired": "Login Required",
+        "inSufficientPermission": "You don't have permission to access this page"
+    }
+}

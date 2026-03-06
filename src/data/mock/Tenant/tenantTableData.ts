@@ -1,0 +1,317 @@
+import { TenantManagementTableDataType } from "@/types/tenantTypes"
+
+const baseTenants = [
+    {
+        id: "770e8400-e29b-41d4-a716-446655440001",
+        code: "LIGA",
+        name: "Liga Gaming",
+        type: "master",
+        status: "active",
+        parent_name: "Liga Gaming",
+        pt_template_id: "aggressive-whitelabel",
+        pt_template_name: "Aggressive Whitelabel",
+        balance_usd: 2500000.00,
+        created_at: 1742503883,
+        updated_at: 1742503883
+    },
+    {
+        id: "880e8400-e29b-41d4-a716-446655440002",
+        code: "WL001",
+        name: "Whitelabel Partner 1",
+        type: "whitelabel",
+        status: "active",
+        parent_name: "Liga Gaming",
+        pt_template_id: "aggressive-whitelabel",
+        pt_template_name: "Aggressive Whitelabel",
+        balance_usd: 125000.50,
+        created_at: 1742403883,
+        updated_at: 1742507483
+    },
+    {
+        id: "880e8400-e29b-41d4-a716-446655440003",
+        code: "WL002",
+        name: "Whitelabel Partner 2",
+        type: "whitelabel",
+        status: "active",
+        parent_name: "Liga Gaming",
+        pt_template_id: "standard-whitelabel",
+        pt_template_name: "Standard Whitelabel",
+        balance_usd: 130000.75,
+        created_at: 1742404883,
+        updated_at: 1742507484
+    },
+    {
+        id: "880e8400-e29b-41d4-a716-446655440004",
+        code: "WL003",
+        name: "Whitelabel Partner 3",
+        type: "whitelabel",
+        status: "inactive",
+        parent_name: "Liga Gaming",
+        pt_template_id: "standard-whitelabel",
+        pt_template_name: "Standard Whitelabel",
+        balance_usd: 110000.00,
+        created_at: 1742405883,
+        updated_at: 1742507485
+    },
+    {
+        id: "880e8400-e29b-41d4-a716-446655440005",
+        code: "WL004",
+        name: "Whitelabel Partner 4",
+        type: "whitelabel",
+        status: "active",
+        parent_name: "Liga Gaming",
+        pt_template_id: "standard-whitelabel",
+        pt_template_name: "Standard Whitelabel",
+        balance_usd: 135500.00,
+        created_at: 1742406883,
+        updated_at: 1742507486
+    },
+    {
+        id: "880e8400-e29b-41d4-a716-446655440006",
+        code: "WL005",
+        name: "Whitelabel Partner 5",
+        type: "whitelabel",
+        status: "active",
+        parent_name: "Liga Gaming",
+        pt_template_id: "standard-whitelabel",
+        pt_template_name: "Standard Whitelabel",
+        balance_usd: 140000.00,
+        created_at: 1742407883,
+        updated_at: 1742507487
+    },
+    {
+        id: "880e8400-e29b-41d4-a716-446655440007",
+        code: "WL006",
+        name: "Whitelabel Partner 6",
+        type: "whitelabel",
+        status: "active",
+        parent_name: "Liga Gaming",
+        pt_template_id: "standard-whitelabel",
+        pt_template_name: "Standard Whitelabel",
+        balance_usd: 145000.00,
+        created_at: 1742408883,
+        updated_at: 1742507488
+    },
+    {
+        id: "880e8400-e29b-41d4-a716-446655440008",
+        code: "WL007",
+        name: "Whitelabel Partner 7",
+        type: "whitelabel",
+        status: "active",
+        parent_name: "Liga Gaming",
+        pt_template_id: "aggressive-whitelabel",
+        pt_template_name: "Aggressive Whitelabel",
+        balance_usd: 150000.00,
+        created_at: 1742409883,
+        updated_at: 1742507489
+    },
+    {
+        id: "880e8400-e29b-41d4-a716-446655440009",
+        code: "WL008",
+        name: "Whitelabel Partner 8",
+        type: "whitelabel",
+        status: "inactive",
+        parent_name: "Liga Gaming",
+        pt_template_id: "aggressive-whitelabel",
+        pt_template_name: "Aggressive Whitelabel",
+        balance_usd: 120000.00,
+        created_at: 1742410883,
+        updated_at: 1742507490
+    },
+    {
+        id: "880e8400-e29b-41d4-a716-446655440010",
+        code: "WL009",
+        name: "Whitelabel Partner 9",
+        type: "whitelabel",
+        status: "active",
+        parent_name: "Liga Gaming",
+        pt_template_id: "aggressive-whitelabel",
+        pt_template_name: "Aggressive Whitelabel",
+        balance_usd: 155000.00,
+        created_at: 1742411883,
+        updated_at: 1742507491
+    },
+    {
+        id: "880e8400-e29b-41d4-a716-446655440011",
+        code: "WL010",
+        name: "Whitelabel Partner 10",
+        type: "whitelabel",
+        status: "active",
+        parent_name: "Liga Gaming",
+        pt_template_id: "aggressive-whitelabel",
+        pt_template_name: "Aggressive Whitelabel",
+        balance_usd: 160000.00,
+        created_at: 1742412883,
+        updated_at: 1742507492
+    },
+    {
+        id: "880e8400-e29b-41d4-a716-446655440012",
+        code: "WL011",
+        name: "Whitelabel Partner 11",
+        type: "whitelabel",
+        status: "active",
+        parent_name: "Liga Gaming",
+        pt_template_id: "aggressive-whitelabel",
+        pt_template_name: "Aggressive Whitelabel",
+        balance_usd: 165000.00,
+        created_at: 1742413883,
+        updated_at: 1742507493
+    },
+    {
+        id: "880e8400-e29b-41d4-a716-446655440013",
+        code: "WL012",
+        name: "Whitelabel Partner 12",
+        type: "whitelabel",
+        status: "active",
+        parent_name: "Liga Gaming",
+        pt_template_id: "aggressive-whitelabel",
+        pt_template_name: "Aggressive Whitelabel",
+        balance_usd: 170000.00,
+        created_at: 1742414883,
+        updated_at: 1742507494
+    },
+    {
+        id: "880e8400-e29b-41d4-a716-446655440014",
+        code: "WL013",
+        name: "Whitelabel Partner 13",
+        type: "whitelabel",
+        status: "inactive",
+        parent_name: "Liga Gaming",
+        pt_template_id: "aggressive-whitelabel",
+        pt_template_name: "Aggressive Whitelabel",
+        balance_usd: 125000.00,
+        created_at: 1742415883,
+        updated_at: 1742507495
+    },
+    {
+        id: "880e8400-e29b-41d4-a716-446655440015",
+        code: "WL014",
+        name: "Whitelabel Partner 14",
+        type: "whitelabel",
+        status: "active",
+        parent_name: "Liga Gaming",
+        pt_template_id: "standard-whitelabel",
+        pt_template_name: "Standard Whitelabel",
+        balance_usd: 175000.00,
+        created_at: 1742416883,
+        updated_at: 1742507496
+    },
+    {
+        id: "880e8400-e29b-41d4-a716-446655440016",
+        code: "WL015",
+        name: "Whitelabel Partner 15",
+        type: "whitelabel",
+        status: "active",
+        parent_name: "Liga Gaming",
+        pt_template_id: "standard-whitelabel",
+        pt_template_name: "Standard Whitelabel",
+        balance_usd: 180000.00,
+        created_at: 1742417883,
+        updated_at: 1742507497
+    },
+    {
+        id: "880e8400-e29b-41d4-a716-446655440017",
+        code: "WL016",
+        name: "Whitelabel Partner 16",
+        type: "whitelabel",
+        status: "active",
+        parent_name: "Liga Gaming",
+        pt_template_id: "standard-whitelabel",
+        pt_template_name: "Standard Whitelabel",
+        balance_usd: 185000.00,
+        created_at: 1742418883,
+        updated_at: 1742507498
+    },
+    {
+        id: "880e8400-e29b-41d4-a716-446655440018",
+        code: "WL017",
+        name: "Whitelabel Partner 17",
+        type: "whitelabel",
+        status: "active",
+        parent_name: "Liga Gaming",
+        pt_template_id: "standard-whitelabel",
+        pt_template_name: "Standard Whitelabel",
+        balance_usd: 190000.00,
+        created_at: 1742419883,
+        updated_at: 1742507499
+    },
+    {
+        id: "880e8400-e29b-41d4-a716-446655440019",
+        code: "WL018",
+        name: "Whitelabel Partner 18",
+        type: "whitelabel",
+        status: "active",
+        parent_name: "Liga Gaming",
+        pt_template_id: "standard-whitelabel",
+        pt_template_name: "Standard Whitelabel",
+        balance_usd: 195000.00,
+        created_at: 1742420883,
+        updated_at: 1742507500
+    },
+    {
+        id: "880e8400-e29b-41d4-a716-446655440020",
+        code: "WL019",
+        name: "Whitelabel Partner 19",
+        type: "whitelabel",
+        status: "inactive",
+        parent_name: "Liga Gaming",
+        pt_template_id: "aggressive-whitelabel",
+        pt_template_name: "Aggressive Whitelabel",
+        balance_usd: 200000.00,
+        created_at: 1742421883,
+        updated_at: 1742507501
+    },
+    {
+        id: "880e8400-e29b-41d4-a716-446655440021",
+        code: "WL020",
+        name: "Whitelabel Partner 20",
+        type: "whitelabel",
+        status: "active",
+        parent_name: "Liga Gaming",
+        pt_template_id: "aggressive-whitelabel",
+        pt_template_name: "Aggressive Whitelabel",
+        balance_usd: 205000.00,
+        created_at: 1742422883,
+        updated_at: 1742507502
+    }
+];
+export const getMockTenantByTenantId = (tenantId: string) => {
+    return {
+        id: tenantId,
+        code: "WL001",
+        name: "Premium Gaming Partner",
+        type: "whitelabel",
+        status: "active",
+        timezone: "America/Los_Angeles",
+        accepted_currencies: ["USD", "EUR", "GBP"],
+        pt_template: {
+            id: "standard-whitelabel",
+            name: "Standard Whitelabel Template",
+            description: "Default PT% configuration for whitelabel partners"
+        },
+        system_access: {
+            promotion_enabled: true,
+            vip_system_enabled: true,
+            affiliate_enabled: false,
+            achievement_enabled: true,
+            rebate_enabled: true,
+            cashback_enabled: true,
+            referral_enabled: true
+        },
+        theme: {
+            id: "sports-pro",
+            name: "Sports Pro Theme"
+        },
+        whitelisted_ips: [
+            "203.0.113.0",
+            "198.51.100.5",
+            "192.168.1.100"
+        ],
+        root_admin_username: "wl001_admin",
+        created_at: 1742503883,
+        updated_at: 1742507483,
+    };
+};
+export const getMockTenants = (): TenantManagementTableDataType[] => {
+    return baseTenants
+}
